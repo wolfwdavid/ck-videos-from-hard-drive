@@ -1,0 +1,400 @@
+{
+	"slug": "videos-from-hard-drive",
+	"name": "Videos from Hard Drive",
+	"blurb": "An archive of 76 older video files moved from a hard drive.",
+	"accent": "#a0303f",
+	"repo": "wolfwdavid/ck-videos-from-hard-drive",
+	"driveFolders": [
+		{
+			"name": "videos-from-hard-drive",
+			"url": "https://drive.google.com/drive/folders/13nSIRV7ZjsZnnXDKLPyDWCEWksmTs_LT"
+		}
+	],
+	"notes": [],
+	"images": [],
+	"documents": [],
+	"media": [
+		{
+			"name": "IMG_0518.m4v",
+			"size": "481.3 MB",
+			"link": "https://drive.google.com/file/d/19zjLKwTIeUdknSue_eV5n6jQcn5bm_1B/view"
+		},
+		{
+			"name": "Movie on 2010-11-04 at 00.20.mov",
+			"size": "18.5 MB",
+			"link": "https://drive.google.com/file/d/1eRuoaCf_DdCSXJ8D5kNz-33oqcMcbLsZ/view"
+		},
+		{
+			"name": "Movie on 2010-11-04 at 18.41.mov",
+			"size": "14.0 MB",
+			"link": "https://drive.google.com/file/d/1cKdD3R4Q2Hg0VXGA1Y422N1uvKYdjwi_/view"
+		},
+		{
+			"name": "Movie on 2010-11-04 at 18.50.mov",
+			"size": "3.1 MB",
+			"link": "https://drive.google.com/file/d/1fUjp1U76yz6Dl_Iizpd9QzCmBxLQYNMG/view"
+		},
+		{
+			"name": "Movie on 2010-11-04 at 18.51 #2.mov",
+			"size": "13.7 MB",
+			"link": "https://drive.google.com/file/d/1JrppjVm-qreMjxbBpjpkxdtj53AX_DEx/view"
+		},
+		{
+			"name": "Movie on 2010-11-04 at 18.51.mov",
+			"size": "1.4 MB",
+			"link": "https://drive.google.com/file/d/1eyYGsusMruaRqHZqfbMvDZoGsdqBGaIO/view"
+		},
+		{
+			"name": "Movie on 2010-11-09 at 11.45.mov",
+			"size": "12.3 MB",
+			"link": "https://drive.google.com/file/d/1KSQ95bvGtGIGAHku5Wm4lJ2THcT7cJtj/view"
+		},
+		{
+			"name": "Movie on 2010-11-20 at 21.25.mov",
+			"size": "11.4 MB",
+			"link": "https://drive.google.com/file/d/14L9RinzSIkg568QlfFjhRlShx_3WJdae/view"
+		},
+		{
+			"name": "Movie on 2011-01-01 at 21.57.mov",
+			"size": "8.2 MB",
+			"link": "https://drive.google.com/file/d/1WKRkVh_4tisHKKwkOx4OjhivQQlTjZpG/view"
+		},
+		{
+			"name": "Movie on 2011-03-07 at 19.10 #2.mov",
+			"size": "9.2 MB",
+			"link": "https://drive.google.com/file/d/17wOsEN8sppPahNRsxcTWd5TVWlpbe17a/view"
+		},
+		{
+			"name": "Movie on 2011-03-12 at 03.05.mov",
+			"size": "21.5 MB",
+			"link": "https://drive.google.com/file/d/1zWhZz1-ZRFTA4FAsIa0zAbTNYoX0o4me/view"
+		},
+		{
+			"name": "Movie on 2011-09-18 at 02.23.mov",
+			"size": "27.5 MB",
+			"link": "https://drive.google.com/file/d/13ZXywyP5r4dwe1WZofVSt3SSzOBZS41_/view"
+		},
+		{
+			"name": "Movie on 2011-09-22 at 18.09.mov",
+			"size": "19.2 MB",
+			"link": "https://drive.google.com/file/d/1WLTA5V-jFm4TuoKqeSt3wXfckGYrVA8l/view"
+		},
+		{
+			"name": "Movie on 2011-09-22 at 18.23.mov",
+			"size": "18.7 MB",
+			"link": "https://drive.google.com/file/d/1iJoVpgrQ2PP9O2aMWbGSow2pDhYFM1Gw/view"
+		},
+		{
+			"name": "Movie on 2011-10-01 at 16.53.mov",
+			"size": "9.2 MB",
+			"link": "https://drive.google.com/file/d/1NNiMerKcXx07TdmMEQfi1TL2eTjG7xWk/view"
+		},
+		{
+			"name": "Movie on 2011-12-11 at 03.00.mov",
+			"size": "10.5 MB",
+			"link": "https://drive.google.com/file/d/1ny-RVVJAHltC3hPiBFnnQ6ywaHduSdDI/view"
+		},
+		{
+			"name": "Movie on 2011-12-11 at 03.03.mov",
+			"size": "41.7 MB",
+			"link": "https://drive.google.com/file/d/1up-oKPTXHvsxQFwhlIAEjTDbRCyysq3w/view"
+		},
+		{
+			"name": "Movie on 2011-12-11 at 03.31.mov",
+			"size": "12.7 MB",
+			"link": "https://drive.google.com/file/d/1_kCgokhRT1wcF2Qa_uhvxu9NArXp1fEF/view"
+		},
+		{
+			"name": "Movie on 2011-12-11 at 03.43.mov",
+			"size": "34.7 MB",
+			"link": "https://drive.google.com/file/d/1357J0KUD8IYlYgsuhnsSMwCKT_DhxDqq/view"
+		},
+		{
+			"name": "Movie on 2011-12-19 at 02.59.mov",
+			"size": "11.6 MB",
+			"link": "https://drive.google.com/file/d/1Vcq5LH9QfRTLvK_GxluUT_3uAux3CE20/view"
+		},
+		{
+			"name": "Movie on 2011-12-24 at 19.16.mov",
+			"size": "12.9 MB",
+			"link": "https://drive.google.com/file/d/1YKePvFgqzUfIfnRZBYdPcbdng2JgHUOo/view"
+		},
+		{
+			"name": "Movie on 2012-01-26 at 16.20.mov",
+			"size": "13.6 MB",
+			"link": "https://drive.google.com/file/d/1wSWstPoY8x3mdXrKLxzx52kXC7MfoJ9c/view"
+		},
+		{
+			"name": "Movie on 2012-01-26 at 16.28 #2.mov",
+			"size": "17.1 MB",
+			"link": "https://drive.google.com/file/d/1meCre816k0l_ApX3OkefIAERV6txQrWG/view"
+		},
+		{
+			"name": "Movie on 2012-01-26 at 16.50.mov",
+			"size": "7.5 MB",
+			"link": "https://drive.google.com/file/d/1Yh86N8kAaDRPQu4uOsId6SET9ExQ07SJ/view"
+		},
+		{
+			"name": "Movie on 2012-01-26 at 17.01.mov",
+			"size": "10.5 MB",
+			"link": "https://drive.google.com/file/d/1R5bIdC9w_R1gJFKMGD1rKRrhNfevauLD/view"
+		},
+		{
+			"name": "Movie on 2012-01-26 at 17.40.mov",
+			"size": "9.5 MB",
+			"link": "https://drive.google.com/file/d/16H6W5Hvd6vWy_9LOOzAw1UFzhV201vyF/view"
+		},
+		{
+			"name": "Movie on 2012-01-26 at 17.47.mov",
+			"size": "12.8 MB",
+			"link": "https://drive.google.com/file/d/1BV9G9jEnUanUM4CpfQXhGpI15Vo_OBI-/view"
+		},
+		{
+			"name": "Movie on 2012-02-15 at 03.18.mov",
+			"size": "13.1 MB",
+			"link": "https://drive.google.com/file/d/1O46gvajfElQQCsMtUlyvP8ptkVoZ4-n_/view"
+		},
+		{
+			"name": "Movie on 2012-02-15 at 03.24.mov",
+			"size": "25.0 MB",
+			"link": "https://drive.google.com/file/d/19HwYAxOKk7i9Ntvt7npEnFbqG5Q51dT0/view"
+		},
+		{
+			"name": "Movie on 2012-02-16 at 17.18.mov",
+			"size": "15.5 MB",
+			"link": "https://drive.google.com/file/d/1k889Jop2-OfRc_FR8cIRVagZxCgtiYRw/view"
+		},
+		{
+			"name": "Movie on 2012-02-16 at 17.24.mov",
+			"size": "29.8 MB",
+			"link": "https://drive.google.com/file/d/1MjB1zd_ZhUJxeoHeYBJi6mGUVjtnzPFQ/view"
+		},
+		{
+			"name": "Movie on 2012-02-23 at 19.37.mov",
+			"size": "11.3 MB",
+			"link": "https://drive.google.com/file/d/1iOESFLU5SaS7RzKqqTVXrD9jbtONG2UL/view"
+		},
+		{
+			"name": "Movie on 2012-03-05 at 22.21.mov",
+			"size": "6.8 MB",
+			"link": "https://drive.google.com/file/d/1XNl3oeqh4y-n-Az2pB_wqvNXZnNeLvgv/view"
+		},
+		{
+			"name": "Movie on 2012-03-25 at 02.30.mov",
+			"size": "106.8 MB",
+			"link": "https://drive.google.com/file/d/1lt2vAIP1MsF2m0VGNHc5F_SGv9bIi499/view"
+		},
+		{
+			"name": "Movie on 2012-03-25 at 03.01.mov",
+			"size": "4.8 MB",
+			"link": "https://drive.google.com/file/d/1Tb1_vp3KdcJ7XPctJcdEhRh4dQ7xAXBD/view"
+		},
+		{
+			"name": "Movie on 2012-03-25 at 03.09.mov",
+			"size": "27.9 MB",
+			"link": "https://drive.google.com/file/d/1kkJaulOIaVoUuUTwqIyvX910n1rZZ9fR/view"
+		},
+		{
+			"name": "Movie on 2012-03-29 at 01.39.mov",
+			"size": "17.6 MB",
+			"link": "https://drive.google.com/file/d/1m2_elQXbfGwNF1LtKzltWlroN8ReaYWT/view"
+		},
+		{
+			"name": "Movie on 2012-04-02 at 18.12.mov",
+			"size": "17.6 MB",
+			"link": "https://drive.google.com/file/d/1vslLBDwk-eI-AuxFs8gfQA5Dget8d-Cn/view"
+		},
+		{
+			"name": "Movie on 2012-04-05 at 03.59.mov",
+			"size": "65.4 MB",
+			"link": "https://drive.google.com/file/d/1BMFuFj6ZeThlw1rO8D_WM7chQw1Rjdv1/view"
+		},
+		{
+			"name": "Movie on 2012-04-09 at 15.36.mov",
+			"size": "26.8 MB",
+			"link": "https://drive.google.com/file/d/1rwQ1HNRMq-qB4SNBTAhPlX_OMMeqWocT/view"
+		},
+		{
+			"name": "Movie on 2012-04-21 at 02.37.mov",
+			"size": "60.8 MB",
+			"link": "https://drive.google.com/file/d/1UHQUTNVGcCR-WMhaEx8BLB8zxOUkIOuq/view"
+		},
+		{
+			"name": "Movie on 2012-04-21 at 02.56.mov",
+			"size": "30.9 MB",
+			"link": "https://drive.google.com/file/d/1jf5T-kMSv94FbjHtBSdk-HgKcziubcxG/view"
+		},
+		{
+			"name": "Movie on 2012-04-21 at 03.20.mov",
+			"size": "51.2 MB",
+			"link": "https://drive.google.com/file/d/1qKslAF9qMRScEOi93nbBibSdDHqZhXVb/view"
+		},
+		{
+			"name": "Movie on 2012-04-24 at 23.37.mov",
+			"size": "32.2 MB",
+			"link": "https://drive.google.com/file/d/1Q67qAro0_Rd0CqkLxGVdOjHRvZKV0Tqx/view"
+		},
+		{
+			"name": "Movie on 2012-04-24 at 23.47.mov",
+			"size": "34.3 MB",
+			"link": "https://drive.google.com/file/d/1Xmx-d0tUQkifpJgNW0A0sRwZL0B_30ck/view"
+		},
+		{
+			"name": "Movie on 2012-04-25 at 00.10.mov",
+			"size": "17.5 MB",
+			"link": "https://drive.google.com/file/d/1u1-s857qWRXH_awksaQBwVM2TjpqACej/view"
+		},
+		{
+			"name": "Movie on 2012-04-25 at 00.18.mov",
+			"size": "60.6 MB",
+			"link": "https://drive.google.com/file/d/1xMQqINWZt7uIW7IqauLm9RokhUwDz5jK/view"
+		},
+		{
+			"name": "Movie on 2012-04-26 at 00.16.mov",
+			"size": "3.9 MB",
+			"link": "https://drive.google.com/file/d/1fT5Oe6QQXi3ze14jdbn6Txo6SkxALTr4/view"
+		},
+		{
+			"name": "Movie on 2012-04-26 at 03.41.mov",
+			"size": "8.9 MB",
+			"link": "https://drive.google.com/file/d/1zUeIAgymdqK34X4h23xLbE7Gt0qU9-Yz/view"
+		},
+		{
+			"name": "Movie on 2012-05-03 at 00.10.mov",
+			"size": "21.7 MB",
+			"link": "https://drive.google.com/file/d/1Un4sUAmbftaVFiywmuKuIg0vw5ccX4WH/view"
+		},
+		{
+			"name": "Movie on 2012-05-03 at 00.27.mov",
+			"size": "20.3 MB",
+			"link": "https://drive.google.com/file/d/18aa6OR2anCWMOiLnGgznacqaChR6L_-T/view"
+		},
+		{
+			"name": "Movie on 2012-05-03 at 18.00.mov",
+			"size": "21.5 MB",
+			"link": "https://drive.google.com/file/d/134VzZmzr6ro8FEJg6TAUjjs05FBuRDHJ/view"
+		},
+		{
+			"name": "Movie on 2012-05-06 at 01.04.mov",
+			"size": "72.1 MB",
+			"link": "https://drive.google.com/file/d/1v6Fi-t1vfzDkSlVI-kM_uJJ8SWgeZL37/view"
+		},
+		{
+			"name": "Movie on 2012-05-06 at 09.18.mov",
+			"size": "11.5 MB",
+			"link": "https://drive.google.com/file/d/1cFI106QrwEbEKMGXxg8msvbCpocosrXz/view"
+		},
+		{
+			"name": "Movie on 2012-05-06 at 09.20.mov",
+			"size": "34.6 MB",
+			"link": "https://drive.google.com/file/d/12Xhy1hbK9d_VjsGAlclRs3Pm0cDKDOr4/view"
+		},
+		{
+			"name": "Movie on 2012-05-07 at 06.13.mov",
+			"size": "27.3 MB",
+			"link": "https://drive.google.com/file/d/1VnUtuxBTsU2jNsVIIVlWr4g2wIVfViHV/view"
+		},
+		{
+			"name": "Movie on 2012-05-07 at 11.30.mov",
+			"size": "13.7 MB",
+			"link": "https://drive.google.com/file/d/1KN-7_zA5pdD1MajCD0JrYgmdb7djHO45/view"
+		},
+		{
+			"name": "Movie on 2012-05-08 at 21.04.mov",
+			"size": "5.6 MB",
+			"link": "https://drive.google.com/file/d/1TWjlbx_l0JLC613WZ68GgsVgDpBPTfiG/view"
+		},
+		{
+			"name": "Movie on 2012-05-08 at 21.10.mov",
+			"size": "19.1 MB",
+			"link": "https://drive.google.com/file/d/1S7ZXOWwDrIKsJvrh1TfwJbpgQDNlD8oc/view"
+		},
+		{
+			"name": "Movie on 2012-06-12 at 21.14.mov",
+			"size": "4.8 MB",
+			"link": "https://drive.google.com/file/d/1KUtm8-brsO3Qzkwio5CpdnZnsAB8r75l/view"
+		},
+		{
+			"name": "Movie on 2012-07-11 at 15.03.mov",
+			"size": "19.7 MB",
+			"link": "https://drive.google.com/file/d/1M7xgduRIXz6ZOVtwcgho3LYsrH_2WMgu/view"
+		},
+		{
+			"name": "Movie on 2012-07-18 at 15.52 #2.mov",
+			"size": "54.7 MB",
+			"link": "https://drive.google.com/file/d/1lPURC6O9oBvvZgf4BFrZrjaIF7eF4GUH/view"
+		},
+		{
+			"name": "Movie on 2012-07-18 at 16.06.mov",
+			"size": "24.9 MB",
+			"link": "https://drive.google.com/file/d/16idox1j6Hwki1Bj4eS-62rYrXEkrRz3r/view"
+		},
+		{
+			"name": "Movie on 2012-11-04 at 21.24.mov",
+			"size": "37.1 MB",
+			"link": "https://drive.google.com/file/d/1yCYUelF-6t_TRA1pJgOBVctYTvlwMXQO/view"
+		},
+		{
+			"name": "Movie on 2012-11-07 at 21.15.mov",
+			"size": "11.6 MB",
+			"link": "https://drive.google.com/file/d/1RKi9AjoT_qiRSzJe70_tGz_GoYDzCD68/view"
+		},
+		{
+			"name": "Movie on 2012-11-07 at 21.20.mov",
+			"size": "48.0 MB",
+			"link": "https://drive.google.com/file/d/1-KhcSFl2OtNr9ajH-HFqUI_l3hRC_d2M/view"
+		},
+		{
+			"name": "Movie on 2012-11-07 at 21.33.mov",
+			"size": "68.2 MB",
+			"link": "https://drive.google.com/file/d/1W5UJp_2HEe_Ov0WPSvnv8TcJNw3u1Fh8/view"
+		},
+		{
+			"name": "Movie on 2012-11-07 at 21.54.mov",
+			"size": "3.3 MB",
+			"link": "https://drive.google.com/file/d/1AZoDFzmrOgB4-6Nh8a539UFICA6WXVQD/view"
+		},
+		{
+			"name": "Movie on 2012-11-13 at 19.10.mov",
+			"size": "7.5 MB",
+			"link": "https://drive.google.com/file/d/1wjbTlr3KCwQHJEfr_DCNzAVA31cf2Ijf/view"
+		},
+		{
+			"name": "Movie on 2012-12-05 at 20.49.mov",
+			"size": "5.7 MB",
+			"link": "https://drive.google.com/file/d/15V-TszuAUXAuiJUT5fEtUcQ1dfmCI3Xc/view"
+		},
+		{
+			"name": "Movie on 2013-01-04 at 18.51.mov",
+			"size": "25.7 MB",
+			"link": "https://drive.google.com/file/d/1v42HkU7M78BM6drT5rfXcCs1c5WFEyA3/view"
+		},
+		{
+			"name": "Movie on 2013-01-04 at 18.59.mov",
+			"size": "17.1 MB",
+			"link": "https://drive.google.com/file/d/1Ck87ytdZNrWtHJzPCEK601uvCVxbBmFf/view"
+		},
+		{
+			"name": "Movie on 2013-01-04 at 19.08.mov",
+			"size": "22.1 MB",
+			"link": "https://drive.google.com/file/d/123TfIbViq6INlrn3Yd5SAzGYzBG_DLOF/view"
+		},
+		{
+			"name": "Movie on 2013-01-04 at 19.25.mov",
+			"size": "47.2 MB",
+			"link": "https://drive.google.com/file/d/18zzFm-BcooEZBtA2Kpm8ZsxVKzEAqhtV/view"
+		},
+		{
+			"name": "old music from hard drive␠/Movie on 2012-04-05 at 04.11.mov",
+			"size": "61.9 MB",
+			"link": "https://drive.google.com/file/d/1fZQsRRX65Zgj3mz_9gbxTfE3vbUrPVll/view"
+		},
+		{
+			"name": "old music from hard drive␠/VID00009.MP4",
+			"size": "214.3 MB",
+			"link": "https://drive.google.com/file/d/1TYGyKFPDJAVLHPCdygrK2ovIs3gV2v62/view"
+		}
+	],
+	"other": [],
+	"privateCount": 0
+}

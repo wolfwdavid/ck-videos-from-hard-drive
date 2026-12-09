@@ -1,0 +1,15 @@
+{
+	"slug": "videos-from-hard-drive",
+	"name": "Videos from Hard Drive",
+	"version": "1.0.0",
+	"blurb": "An archive of 76 older video files moved from a hard drive.",
+	"repo": "wolfwdavid/ck-videos-from-hard-drive",
+	"live": "https://wolfwdavid.github.io/ck-videos-from-hard-drive/",
+	"data": {
+		"kind": "collection",
+		"notes": 0,
+		"images": 0,
+		"documents": 0,
+		"media": 76
+	}
+}
